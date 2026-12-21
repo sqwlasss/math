@@ -7,6 +7,12 @@ Small Python script that finds the area between a quadratic curve and the x-axis
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square)
 
+## Demo
+
+![Plot of x^2 - x - 72 with the area under the x-axis shaded](docs/media/plot.png)
+
+The image is the real plot from `area.py`, saved to PNG by running it headless.
+
 ## What it is
 
 A one-file maths exercise (`area.py`). Given `a`, `b`, `c` of `y = ax^2 + bx + c`, it computes the area of the region that lies below the x-axis and draws the curve with that region shaded. It is an early learning project, not a library.
@@ -59,9 +65,3 @@ python area.py
 ```
 
 A matplotlib window opens and the area is printed in the terminal. (There is no requirements file in the repo; the packages above are what the imports need.)
-
-## Demo
-
-![Plot of x^2 - x - 72 with the area under the x-axis shaded](docs/media/plot.png)
-
-The image is the real plot from `area.py`, saved to PNG by running it headless.
